@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>liaojiabin5 · GitHub Pages</title>
+  <style>
+    :root {
+      --bg: #f6f8fa;
+      --card: #ffffff;
+      --text: #1f2328;
+      --muted: #59636e;
+      --border: #d1d9e0;
+      --accent: #0969da;
+      --accent-soft: #ddf4ff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1117;
+        --card: #161b22;
+        --text: #e6edf3;
+        --muted: #9198a1;
+        --border: #30363d;
+        --accent: #4493f8;
+        --accent-soft: #12283d;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.7;
+    }
+    .card {
+      width: 100%;
+      max-width: 640px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 40px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 12px;
+      border-radius: 999px;
+      letter-spacing: 0.02em;
+    }
+    h1 { margin: 18px 0 6px; font-size: 2rem; letter-spacing: -0.02em; }
+    .subtitle { margin: 0; color: var(--muted); font-size: 1rem; }
+    hr { border: 0; border-top: 1px solid var(--border); margin: 28px 0; }
+    h2 { font-size: 1rem; margin: 0 0 14px; color: var(--muted); font-weight: 600; }
+    ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 16px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      transition: border-color .15s, background .15s;
+    }
+    a:hover { border-color: var(--accent); background: var(--accent-soft); }
+    a span:last-child { color: var(--muted); font-size: 13px; }
+    footer { margin-top: 28px; color: var(--muted); font-size: 13px; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 1px 6px;
+      border-radius: 5px;
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <span class="badge">GitHub Pages</span>
+    <h1>Hi, I'm liaojiabin5</h1>
+    <p class="subtitle">欢迎来到我的个人主页 · 在这里记录代码、项目与学习过程。</p>
+    <hr>
+    <h2>项目与链接</h2>
+    <ul>
+      <li><a href="https://github.com/liaojiabin5/hello-github"><span>hello-github</span><span>第一个练手仓库 →</span></a></li>
+      <li><a href="https://github.com/liaojiabin5"><span>GitHub 个人主页</span><span>查看全部仓库 →</span></a></li>
+    </ul>
+    <footer>
+      编辑本仓库的 <code>index.html</code> 即可自定义这个页面，推送后自动更新。
+    </footer>
+  </main>
+</body>
+</html>
